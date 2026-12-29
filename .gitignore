@@ -1,0 +1,9 @@
+# Local Python MLX TTS environment (500MB+ — do not push to GitHub)
+.venv-tts/
+__pycache__/
+*.pyc
+
+# macOS & temporary files
+.DS_Store
+assets/voice_refs/
+scripts/audio_audit_report.json
