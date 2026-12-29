@@ -673,8 +673,8 @@
     const brandSlot = document.getElementById("brand-logo-slot");
     if (brandSlot) brandSlot.innerHTML = IW.Artwork.getLogoMarkup();
 
-    // Auto-remove Logo & Art tab from the final design once logo + all 5 characters are added
-    const hideStudio = IW.Artwork.isAllArtReady() && !FORCE_STUDIO;
+    // Keep Logo & Art hidden from the public nav (open with ?studio=1 whenever you want to preview art locally)
+    const hideStudio = !FORCE_STUDIO;
     const navStudio = document.getElementById("nav-studio");
     if (navStudio) navStudio.classList.toggle("hidden", hideStudio);
     if (hideStudio && hubView === "studio") hubView = "games";
